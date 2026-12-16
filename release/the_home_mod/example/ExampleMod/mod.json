@@ -1,0 +1,9 @@
+{
+	"name": "Example Mod",
+	"version": "1.0.0",
+	"author": "Nie2Rix",
+	"description": "Shows how a mod for The Home Mod is made.",
+	"main": "main.gd",
+	"dependencies": [],
+	"client_only": true
+}

@@ -1,0 +1,5 @@
+/dist/
+/nexus/
+/release/mods/
+/docs/README_old.md
+__pycache__/
